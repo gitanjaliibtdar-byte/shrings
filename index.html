@@ -12,11 +12,11 @@
   <header>
     <nav>
      <a href="/">Home</a>
-     <a href="/rings">Ring Designs</a>
-     <a href="/customize">Customize</a>
-     <a href="/about">About</a>
-     <a href="/policies">Policies</a>
-     <a href="/contact">Contact</a>
+     <a href="#rings">Ring Designs</a>
+     <a href="#services">Services</a>
+     <a href="#about">About</a>
+     <a href="#policies">Policies</a>
+     <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -41,9 +41,10 @@
     </section>
 
     <section>
-      <div class="customize" id="customize">
-        <h2>Customize Your Ring</h2>
-        <p>Create a unique piece that's all yours</p>
+      <div class="services" id="services">
+        <h2>Our Services</h2>
+        <p>Explore the range of services we offer to make your ring experience exceptional</p>
+
       </div>
     </section>
 
@@ -114,6 +115,48 @@
       </div>
     </section>
 
+    <section>
+      <h2>Enquire form</h2>
+     <form>
+       <label name="name">Name</label><br>
+       <input type="text" name="name" required placeholder="Enter your name"><br><br>
+
+       <label name="email">Email</label><br>
+       <input type="email" name="email" required placeholder="xyz@gmail.com"><br><br>
+
+       <label name="phone">Phone</label><br>
+       <input type="tel" name="phone" placeholder="+91 xxxxx-xxxxx"><br><br>
+
+       <label name="enquiry-type">What can we help with?</label><br>
+       <select name="enquiry-type" required>
+          <option value="ring-sizing">Ring-Sizing</option>
+          <option value="custom-design">Custom Design</option>
+          <option value="order-help">Order Help</option>
+          <option value="other">Other</option>
+       </select><br><br>
+
+       <label name="message" rows="4" cols="20">Message</label><br>
+       <textarea name="message"  placeholder="Tell us little what you're looking for... " required></textarea>
+       <p>Note:Please include at least 10 characters so we can help.</p>
+       <br>
+
+       <label name="contact">Preferred Contact Method</label><br>
+       <select name="contact">
+          <option value="phone">Phone</option>
+          <option value="email">Email</option>
+       </select><br><br>
+
+       <label>
+         <input type="checkbox" name="agree" required>
+        I agree that Shrings may contact me about this enquiry.
+       <p>please see the
+       <a href="#policies" >Privacy Policy</a></p></label>
+       <br>
+
+       <button type="submit">Submit</button>
+     </form>
+    </section>
+
   </main>
 
   <footer>
@@ -121,7 +164,7 @@
 <p>Distinctive rings, made to shine.</p>
 <p>© 2027 Shrings. All rights reserved.</p>
    <a href="#policies" >Privacy Policy</a>
-   · <a href="#policies">Terms & Conditions</a>
+  <a href="#policies">Terms & Conditions</a>
 </footer>
 </body>
 </html>
